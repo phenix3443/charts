@@ -1,0 +1,18 @@
+{
+  "title": "Helm Charts Repo",
+  "description": "Public Helm charts repository.",
+  "navigation": {
+    "Overview": "#overview",
+    "Development": "#development",
+    "License": "#license",
+    "Support": "#support",
+    "Issues": "https://github.com/phenix3443/charts/issues"
+  },
+  "badges": [
+    {
+      "label": "License: GPL-3.0",
+      "url": "https://github.com/phenix3443/charts/blob/main/LICENSE",
+      "image": "https://img.shields.io/badge/license-GPL--3.0-blue"
+    }
+  ]
+}
